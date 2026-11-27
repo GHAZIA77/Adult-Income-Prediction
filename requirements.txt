@@ -1,0 +1,8 @@
+streamlit
+requests
+joblib
+pandas
+fastapi
+uvicorn
+scikit-learn
+xgboost
