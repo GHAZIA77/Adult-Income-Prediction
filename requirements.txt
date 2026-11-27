@@ -1,8 +1,5 @@
-streamlit
-requests
-joblib
-pandas
-fastapi
-uvicorn
-scikit-learn
-xgboost
+streamlit==1.65.0
+pandas==2.3.3
+joblib==1.6.0
+scikit-learn==1.4.2
+xgboost==3.2.0
